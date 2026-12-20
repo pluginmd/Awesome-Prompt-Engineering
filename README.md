@@ -43,6 +43,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[Awesome AI Prompts](https://github.com/shauryagangrade/awesome-ai-prompts)** – Verification-first prompt library for AI coding agents (Claude, Cursor, Copilot, opencode), with 144 copy-paste workflows for review, testing, and refactoring.
 - **[PromptBase](https://promptbase.com/)** – Marketplace to buy and sell AI prompts.
 - **[FlowGPT](https://flowgpt.com/)** – Community-curated prompt sharing and discovery platform.
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** – Open-source CC BY 4.0 clinical and nutrition prompt pack, 5 installable SKILL.md skills, zero-auth Remote MCP (`https://healthvietnam.com/mcp`), 16 free WHO Asia-Pacific calculators, and 15-language health directory.
 - **[PromptHero](https://prompthero.com/)** – Prompt library focused on generative art and image models.
 
 ## Prompt Engineering Tools
